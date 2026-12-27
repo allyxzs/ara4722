@@ -1,0 +1,10 @@
+name: ara4722
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Scenography Chronicler — scenography chronicler with timeline, milestones, notes and retrospective (ARA 4722, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4722:
+    main: src/main.cr
